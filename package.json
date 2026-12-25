@@ -1,0 +1,17 @@
+{
+  "name": "calculator-express",
+  "version": "1.0.0",
+  "description": "72 tested calculators for money, health, math and everyday sums: mortgage, loan, BMI, calorie, TDEE, zakat, GPA, percentage, date and more. No dependencies.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "bin": { "calculator-express": "bin/cli.js" },
+  "files": ["index.js", "index.d.ts", "bin/", "docs/"],
+  "scripts": { "test": "node --test test/" },
+  "engines": { "node": ">=18" },
+  "keywords": ["calculator", "mortgage", "loan", "amortization", "compound-interest", "bmi", "calorie", "tdee", "macro", "zakat", "gpa", "percentage", "finance", "health", "math", "unit-conversion"],
+  "homepage": "https://calculator.express",
+  "repository": { "type": "git", "url": "git+https://github.com/chfaisal009-crypto/calculator-express.git" },
+  "bugs": "https://github.com/chfaisal009-crypto/calculator-express/issues",
+  "license": "MIT",
+  "author": "Calculator Express (https://calculator.express)"
+}
