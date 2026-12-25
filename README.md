@@ -181,7 +181,7 @@ npx github:chfaisal009-crypto/calculator-express eval "2^10 + sqrt(16)"
 
 ## Accuracy
 
-The calculators use published, standard methods, named in [the reference](docs/calculators.md): the fixed-rate loan formula, Mifflin-St Jeor for energy needs, WHO bands for BMI, the US Navy method for body fat, Karvonen heart rate zones, Umm al-Qura for Hijri dates and so on. The test suite checks the worked examples against known figures.
+The calculators use published, standard methods, named in [the reference](docs/calculators.md): the fixed-rate loan formula, Mifflin-St Jeor for energy needs, WHO bands for BMI, the US Navy method for body fat, Karvonen heart rate zones, Umm al-Qura for Hijri dates and so on. The test suite checks published worked examples, classic inheritance cases (including awl and radd) and 31 years of Umm al-Qura dates against outside sources.
 
 Results are estimates for general guidance, not financial, medical, legal or religious advice. If you find a result that looks wrong, please [open an issue](../../issues) with the inputs and the figure you expected.
 
