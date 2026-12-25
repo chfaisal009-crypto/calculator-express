@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>calculator-express in the browser</title></head>
+<body>
+  <label>Bill <input id="bill" type="number" value="60"></label>
+  <label>Tip % <input id="tip" type="number" value="15"></label>
+  <p id="out"></p>
+  <script src="../index.js"></script>
+  <script>
+    function run() {
+      var r = CalculatorExpress.calculate('tip', { bill: bill.value, tip: tip.value, people: 1 });
+      out.textContent = r.result.label + ': ' + r.result.value;
+    }
+    bill.oninput = tip.oninput = run; run();
+  </script>
+</body>
+</html>
