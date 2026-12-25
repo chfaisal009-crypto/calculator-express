@@ -6,7 +6,7 @@
   "types": "index.d.ts",
   "bin": { "calculator-express": "bin/cli.js" },
   "files": ["index.js", "index.d.ts", "bin/", "docs/"],
-  "scripts": { "test": "node --test test/" },
+  "scripts": { "test": "node --test" },
   "engines": { "node": ">=18" },
   "keywords": ["calculator", "mortgage", "loan", "amortization", "compound-interest", "bmi", "calorie", "tdee", "macro", "zakat", "gpa", "percentage", "finance", "health", "math", "unit-conversion"],
   "homepage": "https://calculator.express",
